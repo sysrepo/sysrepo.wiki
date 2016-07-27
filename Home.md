@@ -1,2 +1,7 @@
+In addition to the [README](https://github.com/sysrepo/sysrepo/blob/master/README.md) and [INSTALL](https://github.com/sysrepo/sysrepo/blob/master/INSTALL.md) instructions, here are some further information on Sysrepo Datastore:
+
 * [Frequently-Asked-Questions-(FAQs)](https://github.com/sysrepo/sysrepo/wiki/Frequently-Asked-Questions-(FAQs))
-* [TODO List)](https://github.com/sysrepo/sysrepo/wiki/TODO-List)
+
+* [Contributing](https://github.com/sysrepo/sysrepo/wiki/Contributing)
+
+* [TODO List](https://github.com/sysrepo/sysrepo/wiki/TODO-List)
