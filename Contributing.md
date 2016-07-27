@@ -1,4 +1,4 @@
-Any contributions to the sysrepo datastore code base are welcome. However, here are some rules that need to be followed:
+Any contributions to the sysrepo datastore code base are welcome. However, there are some rules that need to be followed:
 
 1. **Introduce yourself.** Please subscribe to [sysrepo-devel mailing list](http://lists.sysrepo.org/listinfo) and announce that you'll be a new contributor.
 2. **Select a task.** There is plenty of work that needs to be done on several fronts (from the highest priority to the lowest):
