@@ -24,11 +24,17 @@ See https://tools.ietf.org/html/rfc6241#section-8.4
 Public helper API that would allow convenient XPath parsing (e.g. easy access to list keys) and building (e.g. build xpath form an array of nodes).
 
 --
-**5. Performance optimizations**
+**5. Support for Common YANG Data Types**
+
+Sysrepo should support some  
+https://tools.ietf.org/html/rfc6536
+
+--
+**6. Performance optimizations**
 
 * Thread Pool improvements, such as: dynamic thread pool size according to number of CPU cores and runtime requirements, use of a lock-less queue, handling simple requests (without the need of any IO/locks) from the main thread, possible polling for data in workers
 
 --
-**6. Reduce the amount of required dependencies**
+**7. Reduce the amount of required dependencies**
 
 If possible, reduce dependencies on some libraries (or make them optional - allow other substitutes by wrapping them): libavl/libredblack, protobuf-c?, libev?
