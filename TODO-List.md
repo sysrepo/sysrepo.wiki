@@ -5,7 +5,7 @@ If you consider implementing any of these tasks, please write to sysrepo-devel@s
 --
 **1. Ability to subscribe to notifications as a verifier and validate the changes before they are committed**
 
-Support for `SR_SUBSCR_VERIFIER` subscriptions should be added.
+Currently, applications are notified about the changes only AFTER the changes has been written into the datastore (post-commit). To correctly handle runtime errors, applications should be notified even before the changes are written into the datastore with the possibility for the application to return an error and cancel the commit.
 
 --
 **2. NACM (NETCONF Access Control Model)**
@@ -14,8 +14,9 @@ Sysrepo currently offers just module-level access control based on file permissi
 See https://tools.ietf.org/html/rfc6536
 
 --
-**3. Confirmed commit support**
+**3. Confirmed commit / rollback support**
 
+Add support for rollback of committed changes.
 See https://tools.ietf.org/html/rfc6241#section-8.4
 
 --
