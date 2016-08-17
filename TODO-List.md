@@ -39,9 +39,9 @@ Sysrepo should expose some state data via `sysrepocfg` or `sysrepoctl`, or even 
 
 - **Thread Pool improvements**: dynamic thread pool size according to number of CPU cores and runtime requirements, use of a lock-less queue, handling simple requests (without the need of any IO/locks) from the main thread, possible polling for data in workers, not using thread pool in library mode
 
-- **Data Tree reuse**: maintain only single in-memory data tree if it is the same for multiple sessions, reuse already loaded module by copy-config
+- **Data tree reuse**: maintain only single in-memory data tree if it is the same for multiple sessions, reuse already loaded data trees by copy-config
 
-- **Eliminate unix-domain socket communication** - use shared memory for daemon and direct message passing for library maode
+- **Eliminate unix-domain socket communication** - use shared memory for daemon and direct message passing for library mode
 
 --
 **8. Reduce the amount of required dependencies**
