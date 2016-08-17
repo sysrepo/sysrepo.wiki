@@ -24,10 +24,9 @@ See https://tools.ietf.org/html/rfc6241#section-8.4
 Public helper API that would allow convenient XPath parsing (e.g. easy access to list keys) and building (e.g. build xpath form an array of nodes).
 
 --
-**5. Support for Common YANG Data Types**
+**5. Sysrepo state data subsystem**
 
-Sysrepo should support some  
-https://tools.ietf.org/html/rfc6536
+Sysrepo should expose some state data via `sysrepocfg` or `sysrepoctl`, or even as a separate YANG model. Examples of the state data to be exposed: list of active sessions, statistics, list of subscribed applications, list of loaded plugins, ...
 
 --
 **6. Performance optimizations**
