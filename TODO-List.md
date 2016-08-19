@@ -7,6 +7,8 @@ If you consider implementing any of these tasks, please write to sysrepo-devel@s
 
 Currently, applications are notified about the changes only AFTER the changes has been written into the datastore (post-commit). To correctly handle runtime errors, applications should be notified even before the changes are written into the datastore with the possibility for the application to return an error and cancel the commit.
 
+_[planned to be addressed by core dev team in September 2016]_
+
 --
 **2. NACM (NETCONF Access Control Model)**
 
@@ -23,6 +25,8 @@ See https://tools.ietf.org/html/rfc6241#section-8.4
 **4. XPath Processing Helpers**
 
 Public helper API that would allow convenient XPath parsing (e.g. easy access to list keys) and building (e.g. build xpath form an array of nodes).
+
+_[planned to be addressed by core dev team in September 2016]_
 
 --
 **5. Operational data push into datastore**
