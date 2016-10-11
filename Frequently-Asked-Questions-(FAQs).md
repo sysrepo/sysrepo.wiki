@@ -4,3 +4,7 @@ Running datastore is by default disabled for all modules installed in sysrepo, w
 There are two ways for solving the issue:
 * **Modify the content of startup datastore** instead of running, e.g.: `sysrepocfg --datastore=startup ietf-interfaces`
 * **Start the application that subscribes for changes in desired YANG module / subtree**. If there is no such application, an example application called `application_changes_example` can be used for this purpose. It takes one argument - name of the module where it subscribes, e.g.: `application_changes_example ietf-interfaces`. If there is any change within the specified module in the running datastore, the application would print out what has changed.
+
+
+### 2. Can I get notifications about changes in candidate data store?
+The aim of the notifications is to give application/plugin an ability to apply changes of its runnning configuration into its running state. The candidate datastore (from its [definition](https://tools.ietf.org/html/rfc6241#section-8.3.1)) is used to hold configuration data that can be manipulated without impacting the device's current configuration. This is the reason why there is no candidate notifications. Notifications are sent during commit process and not earlier.
