@@ -33,6 +33,8 @@ Sysrepo should expose some state data via `sysrepocfg` or `sysrepoctl`, or even 
 
 - **Eliminate unix-domain socket communication** - use shared memory for daemon and direct message passing for library mode
 
+- **Eliminate context switches of multiple processes** - allow to build `sysrepod`, `sysrepo-plugind`, and potentially also `netopeer2-server` into a single daemon, use direct message passing instead of socket communization
+
 --
 **6. Reduce the amount of required dependencies**
 
