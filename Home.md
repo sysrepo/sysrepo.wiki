@@ -4,6 +4,8 @@ In addition to the [README](https://github.com/sysrepo/sysrepo/blob/master/READM
 
 * [Contributing](https://github.com/sysrepo/sysrepo/wiki/Contributing)
 
+* [Change List](https://github.com/sysrepo/sysrepo/wiki/Change-List)
+
 * [TODO List](https://github.com/sysrepo/sysrepo/wiki/TODO-List)
 
 Lots of other information can be also found on [sysrepo.org](http://www.sysrepo.org/).
