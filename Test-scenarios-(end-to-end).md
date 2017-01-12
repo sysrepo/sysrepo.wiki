@@ -40,3 +40,20 @@ Use cases and scenarios that should be covered by automated tests will be gather
 1. data provider disconnects/reconnect while netconf server + sysrepo is running verify that data can be retrieved
 
 
+### Performance
+
+(by all tests except the first one, execution time should not contain the session creation/cleanup overhead - in other words, tests should be performed on previously opened NC session)
+
+1. Measure time needed to open a NETCONF session
+
+2. Measure time needed to get/set/delete a single config data leaf in the startup datastore 
+
+3. Measure time needed to get/set/delete a config leaf in the startup datastore in batch (get-config/edit-config on large data set divided by number of affected leaves)
+
+4. same as 2. but in running datastore with an application subscribed for change notifications
+
+5. same as 3. but in running datastore with an application subscribed for change notifications
+
+6.  Measure time needed to get a single state data leaf in the running datastore (using a data provider application)
+
+7. Measure time needed to get a state data leaf from the running datastore in batch (get large data set & divide by number of leaves retrieved)
