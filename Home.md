@@ -6,7 +6,7 @@ In addition to the [README](https://github.com/sysrepo/sysrepo/blob/master/READM
 
 * [Change List](https://github.com/sysrepo/sysrepo/wiki/Change-List)
 
-* [Test scenarios](https://github.com/sysrepo/sysrepo/wiki/Test-scenarios)
+* [Test scenarios](https://github.com/sysrepo/sysrepo/wiki/Test-scenarios-(end-to-end))
 
 * [TODO List](https://github.com/sysrepo/sysrepo/wiki/TODO-List)
 
