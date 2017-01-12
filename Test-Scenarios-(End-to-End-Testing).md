@@ -1,6 +1,6 @@
 Use cases and scenarios that should be covered by automated tests will be gathered here.
 
-### Basic data store manipulation
+### A) Basic data store manipulation
 
 1. create leaf, verify that it was created by get-config, delete, verify that it was deleted (test all data types, edit-config to running, candidate + commit, merge + create)
 
@@ -20,12 +20,12 @@ Use cases and scenarios that should be covered by automated tests will be gather
 
 1. test copy-config running->startup, startup->running, candidate->startup verify that copy was successfull by get-config
 
-### Behavior with a subscribed application
+### B) Behavior with a subscribed application
 1. test that verify and apply callbacks are called on commit
 
-1. with data provider subscribed test that get-config returns no state data, get operation returns state and config data as well 
+1. with data provider subscribed, test that get-config returns no state data, get operation returns state and config data as well 
 
-### Error detection / recovery
+### C) Error detection / recovery
 
 1. try to create a list with a missing key - an error should be reported
 
@@ -40,7 +40,7 @@ Use cases and scenarios that should be covered by automated tests will be gather
 1. data provider disconnects/reconnect while netconf server + sysrepo is running verify that data can be retrieved
 
 
-### Performance
+### D) Performance
 
 (by all tests except the first one, execution time should not contain the session creation/cleanup overhead - in other words, tests should be performed on previously opened NC session)
 
