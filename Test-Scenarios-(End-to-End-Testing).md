@@ -44,7 +44,7 @@ Use cases and scenarios that should be covered by automated tests will be gather
 
 1. ...
 
-### D) Performance
+### E) Performance
 
 (by all tests except the first one, execution time should not contain the session creation/cleanup overhead - in other words, tests should be performed on previously opened NC session)
 
