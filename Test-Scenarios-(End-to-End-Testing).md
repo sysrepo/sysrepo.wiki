@@ -8,9 +8,9 @@ Use cases and scenarios that should be covered by automated tests will be gather
 
 1. create nodes inside of a container, retrieve the content of the container, remove the whole container, verify the successful delete
 
-1. create multiple list instance (with more than one key), retrieve all/particular/multiple matching one key predicate/ list instances, delete a list instance, verify that it was deleted
+1. create multiple list instances (with more than one key), retrieve all/particular/multiple matching one key predicate / list instances, delete a list instance, verify that it was deleted
 
-1. combine multiple operation in one request (merge to create some nodes + delete some other)
+1. combine multiple operation in one request (e.g. merge to create some nodes + delete some other)
 
 1. replace operation to modify the content of a container
 
@@ -18,12 +18,22 @@ Use cases and scenarios that should be covered by automated tests will be gather
 
 1. create a list that contains a default node (do not explicitely create node), verify that default node was added 
 
-1. test copy-config running->startup, startup->running, candidate->startup verify that copy was successfull by get-config
+1. test copy-config running->startup, startup->running, candidate->startup verify that copy was successful by get-config
 
 ### B) Behavior with a subscribed application
-1. test that verify and apply callbacks are called on commit
+1. test that verify and apply callbacks are called on commit (both VERIFY and APPLY events) for different types of subscriptions (different subtrees)
 
-1. with data provider subscribed, test that get-config returns no state data, get operation returns state and config data as well 
+1. with multiple subscriptions with different priorities, test that callbacks are called in the correct order
+
+1. with operational data provider subscribed, test that get-config returns no state data, get operation returns state and config data as well 
+
+1. with multiple operational data providers subscribed, test that correct ones are asked for data using different get filter criteria
+
+1. send a RPC/action from NC client, test that RPC/action is correctly delivered to the subscribed application
+
+1. subscribe for event notifications in the NC client, generate a notification in sysrepo, test that a notification is correctly delivered to the subscribed application and to the NC client
+
+1. test notification replay in NC client
 
 ### C) Error detection / recovery
 
@@ -35,14 +45,22 @@ Use cases and scenarios that should be covered by automated tests will be gather
 
 1. try to create a list that violates when/must condition - expect an error
 
-1. sysrepo daemon is restarted while a session is still opened. Verify that error is detected and after reconnect the communication can continue.
+1. configuration data subscription returns an error from VERIFY callback - check that commit is correctly rolled back and ABORT callbacks are called
 
-1. data provider disconnects/reconnect while netconf server + sysrepo is running verify that data can be retrieved
+1. sysrepo daemon is restarted while a netconf session is still opened. Verify that error is detected and after reconnect the communication can continue.
+
+1. data provider disconnects/reconnect while netconf server + sysrepo is running, verify that data can still be retrieved
 
 
 ### D) Access Control / NACM
 
-1. ...
+1. with a user with limited privileges, test that get without filters successfully returns all data that the user can read, and omits all data they can not read
+
+1. test reading from a module where the user does not have read access - expect an error
+
+1. test writing to a module where the user does not have write access - expect an error
+
+**(NACM tests TBD)**
 
 ### E) Performance
 
