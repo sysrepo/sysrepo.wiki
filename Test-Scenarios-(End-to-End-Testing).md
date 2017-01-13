@@ -1,4 +1,4 @@
-Use cases and scenarios that should be covered by automated tests will be gathered here.
+Use cases and scenarios that should be covered by automated tests will be gathered here. All test are supposed to be executed from a NETCONF client, via SSH/TLS to Netopeer2 to Sysrepo.
 
 ### A) Basic data store manipulation
 
@@ -16,7 +16,7 @@ Use cases and scenarios that should be covered by automated tests will be gather
 
 1. remove operation for non-existing leaf, leaf-list, list, presence container - no error should be created
 
-1. create a list that contains a default node (do not explicitely create node), verify that default node was added 
+1. create a list that contains a default node (do not explicitly create node), verify that default node was added 
 
 1. test copy-config running->startup, startup->running, candidate->startup verify that copy was successful by get-config
 
