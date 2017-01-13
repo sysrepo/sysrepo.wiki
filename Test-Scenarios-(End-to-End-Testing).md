@@ -1,4 +1,4 @@
-Use cases and scenarios that should be covered by automated tests will be gathered here. All test are supposed to be executed from a NETCONF client, via SSH/TLS to Netopeer2 to Sysrepo.
+Use cases and scenarios that should be covered by automated tests will be gathered here. All test are supposed to be executed from a NETCONF client, via SSH/TLS to Netopeer2 and to Sysrepo.
 
 ### A) Basic data store manipulation
 
