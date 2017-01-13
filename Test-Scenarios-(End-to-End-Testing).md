@@ -16,9 +16,11 @@ Use cases and scenarios that should be covered by automated tests will be gather
 
 1. remove operation for non-existing leaf, leaf-list, list, presence container - no error should be created
 
-1. create a list that contains a default node (do not explicitly create node), verify that default node was added 
+1. create a list that contains a default node (do not explicitly create node), verify that default node was added. Test getting data using all possible with-defaults modes (`report-all`, `report-all-tagged`, `explicit`, `trim`) and verify that result is as expected.
 
 1. test copy-config running->startup, startup->running, candidate->startup verify that copy was successful by get-config
+
+1. test locking of each datastore. Write access from other sessions should be denied, until the lock is released / lock session closed / killed.
 
 ### B) Behavior with a subscribed application
 1. test that verify and apply callbacks are called on commit (both VERIFY and APPLY events) for different types of subscriptions (different subtrees)
