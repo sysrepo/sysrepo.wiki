@@ -3,9 +3,9 @@
 If you consider implementing any of these tasks, please write to sysrepo-devel@sysrepo.org first.
 
 --
-**1. Confirmed commit / rollback support**
+**1. Confirmed commit support**
 
-Add support for rollback of committed changes.
+Add support for confirmed commit capability.
 See https://tools.ietf.org/html/rfc6241#section-8.4
 
 --
