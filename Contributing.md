@@ -9,5 +9,5 @@
 3. **Assign the task.** For _Bugs_ and _Enhancements_ use the assign button on the GitHub page. For _New features_, please write to the [sysrepo-devel mailing list](http://lists.sysrepo.org/listinfo).
 4. **Write the code.** Fork sysrepo to your GitHub account and start coding. In sysrepo code, we tend to follow the [libyang coding style](https://github.com/CESNET/libyang/blob/master/CODINGSTYLE) with some minor exceptions. Read some code and try to get familiar with the existing style.
 5. **Write the tests.** This is a very important step that cannot be skipped, not even for bugfixes. Always have your code covered by unit tests. Once you open a pull request, [Codecov](https://codecov.io/github/sysrepo/sysrepo?branch=master) will automatically measure your code coverage. If your new code is not covered enough (in general at least to 75%), it cannot be merged.
-6. **Open a pull request.** For bugs, open it into `master` branch, for all other tasks into `devel` branch. We merge `devel` into `master` regularly, after some testing period.
+6. **Open a pull request.** For all other tasks open them in `devel` branch. We merge `devel` into `master` regularly, after some testing period and a realease.
 7. **Wait for review and address the comments.** The reviewers sometimes tend to be too strict. Bear with them. The ultimate goal of all of us is a great code quality.
